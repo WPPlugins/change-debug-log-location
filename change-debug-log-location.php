@@ -4,8 +4,9 @@ Plugin Name: Change Debug Log Location
 Description: Custom code for Change debug log location.
 Author: Jose Mortellaro
 Author URI: https://josemortellaro.com/
+Plugin URI: https://josemortellaro.com/
 Domain Path: /languages/
-Version: 0.0.1
+Version: 0.0.2
 Text Domain: cdll
 Domain Path: /languages/
 */

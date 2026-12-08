@@ -1,10 +1,9 @@
 === Change Debug Log Location ===
 Contributors: giuse
-Donate link: buymeacoffee.com/josem
 Tags: It changes the title and the location of the file debug.log.
 Requires at least: 4.6
-Tested up to: 6.3
-Stable tag: 0.0.1
+Tested up to: 7.2
+Stable tag: 0.0.2
 Requires PHP: 5.6
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
@@ -37,8 +36,15 @@ Of course, if the debug is disabled because you don't need it (the default of Wo
 
 
 
+== Help ==
+If you need help open a thread on the support forum of this plugin.
+Please, before posting enable the debugging in wp-config.php. Need a step-by-step guide? Read <a href="https://freesoul-deactivate-plugins.com/how-to-enable-debugging-in-wordpress-a-step-by-step-guide/">this detailed tutorial</a> on <a href="https://freesoul-deactivate-plugins.com/how-to-enable-debugging-in-wordpress-a-step-by-step-guide/">how to enable debugging in WordPress</a> to learn more.
+
 
 == Changelog ==
+
+= 0.0.2 =
+* Checked WordPress 6.4
 
 = 0.0.1 =
 * First release
